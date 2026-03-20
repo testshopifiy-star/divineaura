@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact DivineAura — reach out to our team for enquiries, custom orders, or to seek a spiritual consultation." />
+    <title>Contact Us | DivineAura</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+    <style>
+        .form-half {
+            flex: 1;
+        }
+        .contact-form .form-label {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 8px;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .form-submit-btn {
+            width: 100%;
+            height: 54px;
+            margin-top: 10px;
+        }
+
+        .success-msg {
+            display: none;
+            padding: 15px;
+            background: rgba(75, 181, 67, 0.1);
+            border: 1px solid rgba(75, 181, 67, 0.3);
+            color: #4bb543;
+            font-weight: 500;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .map-wrapper {
+            margin: 60px 0;
+            height: 400px;
+            background: var(--bg-secondary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid var(--border-color);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .map-wrapper iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .faq-section {
+            padding: 80px 0;
+            background: var(--bg-secondary);
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--border-color);
+            padding: 0;
+        }
+
+        .faq-header {
+            width: 100%;
+            padding: 22px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            font-family: var(--font-body);
+            font-size: 17px;
+            font-weight: 500;
+            color: var(--text-main);
+            text-align: left;
+        }
+
+        .faq-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            color: var(--text-muted);
+            line-height: 1.7;
+        }
+
+        .faq-item.active .faq-content {
+            max-height: 300px;
+            padding-bottom: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .contact-info-item { text-align: center; }
+            .contact-icon { text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">DivineAura</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#" title="Search"><i class="ti ti-search"></i></a>
+                <a href="#" title="Wishlist"><i class="ti ti-heart"></i></a>
+                <a href="cart.html" title="Cart" style="position:relative;">
+                    <i class="ti ti-shopping-bag"></i>
+                    <span class="cart-count">2</span>
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Open menu"><i class="ti ti-menu-2"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== PAGE HEADER ===== -->
+    <div class="page-header">
+        <div class="container">
+            <h1 class="page-title">Reach Out to Us</h1>
+            <p class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Contact</p>
+        </div>
+    </div>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section style="padding:80px 0;">
+        <div class="container">
+            <div class="contact-layout">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <p style="font-size:14px;text-transform:uppercase;letter-spacing:2px;color:var(--primary-color);margin-bottom:15px;">Get in Touch</p>
+                    <h2 style="font-family:var(--font-heading);font-size:36px;margin-bottom:25px;line-height:1.2;">We're Here to <em>Serve You</em></h2>
+                    <p style="color:var(--text-muted);line-height:1.8;margin-bottom:40px;">Have a question about an order, need help choosing a custom piece, or wish to speak to our Vedic advisor about the ideal jewellery for your spiritual needs? We're always available.</p>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="ti ti-map-pin"></i></div>
+                        <h4 class="contact-info-title">Our Workshop</h4>
+                        <p class="contact-info-text">DivineAura Studio, Kashi Vishwanath Marg,<br />Godowlia, Varanasi – 221 001,<br />Uttar Pradesh, India</p>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="ti ti-phone"></i></div>
+                        <h4 class="contact-info-title">Telephone</h4>
+                        <p class="contact-info-text">+91 98765 43210 (Mon–Sat, 10am–7pm)<br />+91 99887 76655 (WhatsApp Orders)</p>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="ti ti-mail"></i></div>
+                        <h4 class="contact-info-title">Email</h4>
+                        <p class="contact-info-text">blessings@divineaura.in<br />customorders@divineaura.in</p>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="ti ti-clock"></i></div>
+                        <h4 class="contact-info-title">Working Hours</h4>
+                        <p class="contact-info-text">Monday – Saturday: 10:00 AM – 7:00 PM<br />Sunday: 11:00 AM – 4:00 PM</p>
+                    </div>
+
+                    <div style="margin-top:40px;padding-top:30px;border-top:1px solid var(--border-color);">
+                        <p style="font-weight:500;margin-bottom:20px;text-transform:uppercase;letter-spacing:1px;font-size:14px;">Follow Us</p>
+                        <div style="display:flex;gap:15px;">
+                            <a href="#" id="social-instagram" style="width:44px;height:44px;background:var(--bg-secondary);border:1px solid var(--border-color);display:flex;align-items:center;justify-content:center;font-size:18px;transition:var(--transition);" title="Instagram" onmouseover="this.style.background='var(--primary-color)';this.style.color='#fff';" onmouseout="this.style.background='var(--bg-secondary)';this.style.color='';"><i class="ti ti-brand-instagram"></i></a>
+                            <a href="#" id="social-facebook" style="width:44px;height:44px;background:var(--bg-secondary);border:1px solid var(--border-color);display:flex;align-items:center;justify-content:center;font-size:18px;transition:var(--transition);" title="Facebook" onmouseover="this.style.background='var(--primary-color)';this.style.color='#fff';" onmouseout="this.style.background='var(--bg-secondary)';this.style.color='';"><i class="ti ti-brand-facebook"></i></a>
+                            <a href="#" id="social-pinterest" style="width:44px;height:44px;background:var(--bg-secondary);border:1px solid var(--border-color);display:flex;align-items:center;justify-content:center;font-size:18px;transition:var(--transition);" title="Pinterest" onmouseover="this.style.background='var(--primary-color)';this.style.color='#fff';" onmouseout="this.style.background='var(--bg-secondary)';this.style.color='';"><i class="ti ti-brand-pinterest"></i></a>
+                            <a href="#" id="social-youtube" style="width:44px;height:44px;background:var(--bg-secondary);border:1px solid var(--border-color);display:flex;align-items:center;justify-content:center;font-size:18px;transition:var(--transition);" title="YouTube" onmouseover="this.style.background='var(--primary-color)';this.style.color='#fff';" onmouseout="this.style.background='var(--bg-secondary)';this.style.color='';"><i class="ti ti-brand-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <h3 style="font-family:var(--font-heading);font-size:28px;margin-bottom:30px;padding-bottom:20px;border-bottom:1px solid var(--border-color);">Send Us a Message</h3>
+                    <form id="contact-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-half">
+                                <label class="form-label" for="first-name">First Name *</label>
+                                <input type="text" id="first-name" class="form-control" placeholder="Your first name" required />
+                            </div>
+                            <div class="form-half">
+                                <label class="form-label" for="last-name">Last Name</label>
+                                <input type="text" id="last-name" class="form-control" placeholder="Your last name" />
+                            </div>
+                        </div>
+                        <div class="form-group-full">
+                            <label class="form-label" for="email-input">Email Address *</label>
+                            <input type="email" id="email-input" class="form-control" placeholder="yourname@email.com" required />
+                        </div>
+                        <div class="form-group-full">
+                            <label class="form-label" for="phone-input">Phone Number</label>
+                            <input type="tel" id="phone-input" class="form-control" placeholder="+91 XXXXX XXXXX" />
+                        </div>
+                        <div class="form-group-full">
+                            <label class="form-label" for="subject-select">Subject *</label>
+                            <select id="subject-select" class="form-control" required>
+                                <option value="">— Select a subject —</option>
+                                <option>Order Enquiry</option>
+                                <option>Custom Order / Bespoke Jewellery</option>
+                                <option>Spiritual Consultation</option>
+                                <option>Return / Exchange</option>
+                                <option>Wholesale Enquiry</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group-full">
+                            <label class="form-label" for="message-input">Your Message *</label>
+                            <textarea id="message-input" class="form-control" placeholder="Tell us how we can assist you..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary form-submit-btn" id="submit-btn">
+                            Send Message &nbsp;<i class="ti ti-send"></i>
+                        </button>
+                        <div class="success-msg" id="success-msg">
+                            <i class="ti ti-circle-check"></i> &nbsp; Thank you! Your message has been received. We will respond within 24 hours.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MAP ===== -->
+    <div class="container">
+        <div class="map-wrapper">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3605.128!2d82.9741!3d25.3176!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x398e2db76febcf4d%3A0x68a2c021e0c8f48d!2sGodowlia%2C%20Varanasi%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="DivineAura Location Map">
+            </iframe>
+        </div>
+    </div>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header" style="margin-bottom:40px;">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+            <div style="max-width:800px;margin:0 auto;">
+                <div class="faq-item active">
+                    <button class="faq-header">
+                        Is the spiritual energisation process authentic?
+                        <i class="ti ti-minus" id="faq-icon-1"></i>
+                    </button>
+                    <div class="faq-content">
+                        Yes, absolutely. Each piece undergoes a formal 48-hour Vedic ritual overseen by our in-house pandit, Pt. Ramakrishna Shastri — a Kashi-certified Vedic scholar with 30+ years of experience. You receive a signed Sacred Energisation Certificate with every order.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-header">
+                        Can I customise a piece for a specific deity or occasion?
+                        <i class="ti ti-plus" id="faq-icon-2"></i>
+                    </button>
+                    <div class="faq-content">
+                        Absolutely. We offer bespoke and custom jewellery creation services. You can share your requirements via email at customorders@divineaura.in or call our workshop. Turnaround time for custom pieces is typically 15–30 working days.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-header">
+                        What is the return and exchange policy?
+                        <i class="ti ti-plus" id="faq-icon-3"></i>
+                    </button>
+                    <div class="faq-content">
+                        We accept returns and exchanges within 30 days of delivery, provided the item is in its original, unworn condition with all packaging intact. Custom orders are non-refundable. Please email returns@divineaura.in to initiate any request.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-header">
+                        How do you ensure purity of your gold and silver?
+                        <i class="ti ti-plus" id="faq-icon-4"></i>
+                    </button>
+                    <div class="faq-content">
+                        All gold used in our products is BIS Hallmarked and verified independently. Our silver is 92.5 Sterling Silver with a purity certificate. We provide hallmark documentation and a certificate of authenticity with every purchase.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-header">
+                        Do you offer bulk or wholesale orders for temples?
+                        <i class="ti ti-plus" id="faq-icon-5"></i>
+                    </button>
+                    <div class="faq-content">
+                        Yes, we have a dedicated wholesale division serving temples, spiritual organisations, and corporate gifting. Contact us at wholesale@divineaura.in for volume pricing and custom requirement discussions.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <span class="footer-logo">DivineAura</span>
+                    <p class="footer-desc">Sacred jewellery crafted with devotion and blessed with ancient Vedic rituals.</p>
+                    <div class="social-links">
+                        <a href="#" title="Instagram"><i class="ti ti-brand-instagram"></i></a>
+                        <a href="#" title="Facebook"><i class="ti ti-brand-facebook"></i></a>
+                        <a href="#" title="Pinterest"><i class="ti ti-brand-pinterest"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Categories</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Sacred Rings</a></li>
+                        <li><a href="#">Divine Pendants</a></li>
+                        <li><a href="#">Blessed Bracelets</a></li>
+                        <li><a href="#">Earrings</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Stay Blessed</h4>
+                    <p style="color:#999;font-size:14px;margin-bottom:8px;">Subscribe for new arrivals.</p>
+                    <div class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Your email..." />
+                        <button class="newsletter-btn"><i class="ti ti-send"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 DivineAura. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Contact Form Submission
+        const contactForm = document.getElementById('contact-form');
+        const successMsg = document.getElementById('success-msg');
+
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const btn = document.getElementById('submit-btn');
+                btn.innerHTML = 'Sending... <i class="ti ti-loader"></i>';
+                btn.disabled = true;
+
+                setTimeout(() => {
+                    successMsg.style.display = 'block';
+                    btn.innerHTML = 'Message Sent ✓';
+                    btn.style.backgroundColor = '#4bb543';
+                    btn.style.borderColor = '#4bb543';
+                    contactForm.reset();
+                }, 1500);
+            });
+        }
+
+        // FAQ Accordion
+        document.querySelectorAll('.faq-header').forEach((header, index) => {
+            header.addEventListener('click', function() {
+                const item = this.parentElement;
+                const isActive = item.classList.contains('active');
+
+                document.querySelectorAll('.faq-item').forEach((faqItem, i) => {
+                    faqItem.classList.remove('active');
+                    const icon = faqItem.querySelector('.faq-header i');
+                    if (icon) {
+                        icon.classList.remove('ti-minus');
+                        icon.classList.add('ti-plus');
+                    }
+                });
+
+                if (!isActive) {
+                    item.classList.add('active');
+                    const icon = this.querySelector('i');
+                    if (icon) {
+                        icon.classList.remove('ti-plus');
+                        icon.classList.add('ti-minus');
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
